@@ -6,7 +6,7 @@ version "0.10.0" "2.0.0-alpha1" "2.0.0-alpha2" "2.0.0-alpha3" "2.0.0-alpha4"
         "2.0.0" "2.0.1" "2.2.0" "2.3.0" "2.4.0" "2.5.0" "2.7.0" "2.8.0" "2.9.1" "2.10.0"
         "2.11.1" "2.12.0" "2.13.0" "2.14.0" "2.15.0" "2.16.0" "2.17.0" "2.17.2" "2.18.0"
         "2.19.0" "2.20.0" "2.21.1" "2.22.0" "2.23.1" "2.24.1" "2.26.1" "3.0.0-alpha.3"
-        "3.0.0-alpha.5" {
+        "3.0.0-alpha.5" "3.1.0" {
   auto-version {
     github-release = "alecthomas/chroma"
   }
@@ -145,4 +145,8 @@ sha256sums = {
   "https://github.com/alecthomas/chroma/releases/download/v3.0.0-alpha.5/chroma-3.0.0-alpha.5-darwin-amd64.tar.gz": "0fc5347035b3c4255ad1f8486f441936b3914be91007ec349b7f07b98de71256",
   "https://github.com/alecthomas/chroma/releases/download/v3.0.0-alpha.5/chroma-3.0.0-alpha.5-darwin-arm64.tar.gz": "8bbbb214acf0931ecb5f130fc7922cbb19e51420c7972c906339a31dca827064",
   "https://github.com/alecthomas/chroma/releases/download/v3.0.0-alpha.5/chroma-3.0.0-alpha.5-linux-arm64.tar.gz": "5dba8d5226d7cf76901edb53ede831ab91738611255c597a7c2d159703d8b7d6",
+  "https://github.com/alecthomas/chroma/releases/download/v3.1.0/chroma-3.1.0-linux-amd64.tar.gz": "a66bbe524cb0896a049ddb0913285a53567037c3b4627d52329844c6748a8d25",
+  "https://github.com/alecthomas/chroma/releases/download/v3.1.0/chroma-3.1.0-darwin-arm64.tar.gz": "c9acc4d29548d0a73467ab5f51b28707aba99ffcd77c488b209ecd639fd6468d",
+  "https://github.com/alecthomas/chroma/releases/download/v3.1.0/chroma-3.1.0-darwin-amd64.tar.gz": "6e3d28decf3a21b3ca7e82918e39ac4d1bf84c257f688d74f940d98537826165",
+  "https://github.com/alecthomas/chroma/releases/download/v3.1.0/chroma-3.1.0-linux-arm64.tar.gz": "0bf42139bed723247afeea691cfb62671df6625c31532b06b7405d033f1a4cca",
 }
