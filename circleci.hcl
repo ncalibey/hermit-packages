@@ -29,7 +29,7 @@ version "0.1.29041" "0.1.29314" "0.1.29560" "0.1.29658" "0.1.29936" "0.1.30163"
         "0.1.33163" "0.1.33494" "0.1.33826" "0.1.34038" "0.1.34283" "0.1.34422" "0.1.34685"
         "0.1.34770" "0.1.34950" "0.1.35213" "0.1.36106" "0.1.36202" "0.1.38646" "1.0.47244"
         "1.0.48490" "1.0.49774" "1.0.50006" "1.0.51932" "1.5.0" "1.11.0" "1.14.0" "1.15.0"
-        "1.17.0" "1.18.0" "1.20.0" {
+        "1.17.0" "1.18.0" "1.20.0" "1.22.0" {
   auto-version {
     github-release = "CircleCI-Public/circleci-cli"
   }
@@ -192,4 +192,7 @@ sha256sums = {
   "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_darwin_amd64.tar.gz": "805050f76a2f719c9c2a76fbb773a5c8a1b190d70ca1ee2bd12327902418e685",
   "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_darwin_arm64.tar.gz": "e7e6507884ef8b47ad7563e6cae9e1ec30cf0959e0b1201ccc20ef418f33b45b",
   "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_linux_amd64.tar.gz": "1080fb8bc7766fe0b03398cfc00446a4c19ff2cfaef604bd5c84a819bf8947e6",
+  "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_darwin_arm64.tar.gz": "90dfc7bc5b89862f0360a7f2a34e9e63e1fbebaad89aeec6e331dc7dac56c6fc",
+  "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_amd64.tar.gz": "01f230b2ff65ee638a3233a90b969cadd4dc7b1ec3ce400cb4bd81e9717154a4",
+  "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_darwin_amd64.tar.gz": "5d16d6a0114f5ef4ec55d34dbc00b2d53bbc3b8c3e6e48c967a1801c15fdc0d9",
 }
