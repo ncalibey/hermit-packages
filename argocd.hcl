@@ -20,7 +20,7 @@ version "2.10.1" "2.9.7" "2.10.2" "2.10.3" "2.10.4" "2.10.5" "2.10.6" "2.8.16"
         "3.0.6" "3.0.11" "3.0.12" "3.1.0" "3.0.13" "3.0.16" "2.12.13" "3.1.4" "3.1.5" "3.1.6"
         "3.1.9" "3.2.0" "3.2.1" "3.2.3" "3.2.5" "3.2.6" "3.3.0" "3.3.1" "3.3.2" "3.3.3" "3.3.4"
         "3.3.6" "3.3.7" "3.3.9" "3.4.2" "3.4.3" "3.4.4" "3.4.5" "3.5.1" "3.5.2" "3.5.3" "3.5.4"
-        "3.5.6" "3.6.3" {
+        "3.5.6" "3.6.3" "3.6.4" {
   auto-version {
     github-release = "argoproj/argo-cd"
   }
@@ -379,4 +379,8 @@ sha256sums = {
   "https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-darwin-amd64": "21acb09f5bbf53ee04b213fa9e0d1ce80a5efa6ad597107084dbc7c09a601721",
   "https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-linux-amd64": "3750cd7ed2a2ef05c640344b86f29aa99c9783e847c8f326c81e3900ad39412b",
   "https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-linux-arm64": "04a7b681d6c5eec193159705c5556114f8cba98abada4c17c3991124065e1964",
+  "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-amd64": "918edd91b3e2d5444fc0c682336707cf3fd9eca73bb80a95b890a46494ebef7c",
+  "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-arm64": "805dc42b103d5cd5d065d7740d106c04a0bc1f29b14b3413236068a6107ee7fb",
+  "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-darwin-amd64": "fb3fb88f245b08bb08881fdfe44c94baad2397a671e8812cdb9c5dea119aad2a",
+  "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-darwin-arm64": "775f85e403a5081f1b78d4e46970d40e61a5566255aba201634a1ad86ce921e0",
 }
