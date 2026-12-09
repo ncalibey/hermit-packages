@@ -17,7 +17,8 @@ version "0.12.2" "0.13.1" "0.13.2" "0.13.3" "0.13.4" "0.13.5" "0.13.6" "0.14.1"
         "0.21.6" "0.21.7" "0.21.8" "0.22.0" "0.22.1" "0.22.2" "0.23.0" "0.23.1" "0.23.2"
         "0.23.3" "0.23.4" "0.23.5" "0.24.0" "0.24.2" "1.0.0" "1.0.1" "1.0.2" "1.0.3" "1.1.0"
         "1.1.1" "1.1.2" "1.1.3" "1.1.4" "2.0.1" "2.1.0" "2.2.0" "2.3.0" "2.3.1" "2.3.2" "2.3.4"
-        "2.3.5" "2.3.6" "2.4.0" "2.4.1" "2.4.2" "2.4.3" "2.4.4" "2.4.5" "2.4.6" "2.4.7" "2.5.3" {
+        "2.3.5" "2.3.6" "2.4.0" "2.4.1" "2.4.2" "2.4.3" "2.4.4" "2.4.5" "2.4.6" "2.4.7" "2.5.3"
+        "2.6.0" {
   auto-version {
     github-release = "turbot/steampipe"
   }
@@ -393,4 +394,8 @@ sha256sums = {
   "https://github.com/turbot/steampipe/releases/download/v2.5.3/steampipe_darwin_arm64.zip": "370971e32d3352ddfd3e9f17311e09b5ab0234d6efa8ede252e37497353632f2",
   "https://github.com/turbot/steampipe/releases/download/v2.5.3/steampipe_linux_amd64.tar.gz": "7c990eab6dae6aec2b638bb8787fe0c5d1b8c7aa51a3363657137f62e1ed73a4",
   "https://github.com/turbot/steampipe/releases/download/v2.5.3/steampipe_darwin_amd64.zip": "b11643989fb7573f225e92e327153b03e4f0973276d860387c6c28aa7671b7f2",
+  "https://github.com/turbot/steampipe/releases/download/v2.6.0/steampipe_darwin_amd64.zip": "6fe5c0099602ce6d74a37096bdf920f0f79e139eec0d90dcf27e90809d55775b",
+  "https://github.com/turbot/steampipe/releases/download/v2.6.0/steampipe_darwin_arm64.zip": "0bb516e00c75e03485abaf377c7c151ccb1cd39db339b9245feebf2c5fb560eb",
+  "https://github.com/turbot/steampipe/releases/download/v2.6.0/steampipe_linux_amd64.tar.gz": "786149cb4b43aca42e90c2a5f13072af36e0c4ac2d491274da58dcbaa943a50e",
+  "https://github.com/turbot/steampipe/releases/download/v2.6.0/steampipe_linux_arm64.tar.gz": "6b7fb08e43580c837d6201762a9379de00b9cd72567e0401cce1863149c16400",
 }

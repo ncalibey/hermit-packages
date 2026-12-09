@@ -5,7 +5,7 @@ source = "https://github.com/gopasspw/gopass/releases/download/v${version}/gopas
 sha256-source = "https://github.com/gopasspw/gopass/releases/download/v${version}/gopass_${version}_SHA256SUMS"
 
 version "1.15.15" "1.15.16" "1.15.17" "1.15.18" "1.16.0" "1.16.1" "1.17.0" "1.17.2"
-        "1.17.3" "1.17.4" "1.17.5" {
+        "1.17.3" "1.17.4" "1.17.5" "1.17.7" {
   auto-version {
     github-release = "gopasspw/gopass"
   }
@@ -56,4 +56,8 @@ sha256sums = {
   "https://github.com/gopasspw/gopass/releases/download/v1.17.5/gopass-1.17.5-darwin-amd64.tar.gz": "dc1740595bdde75bebe3d56ed0b30ba42c4101930bc6625a95de9176db7cfcf4",
   "https://github.com/gopasspw/gopass/releases/download/v1.17.5/gopass-1.17.5-darwin-arm64.tar.gz": "a96c8aed3d32c8768b2f2b690c3d1f0f5aeb4445fd0877e9d4c5c105adb209ce",
   "https://github.com/gopasspw/gopass/releases/download/v1.17.5/gopass-1.17.5-linux-arm64.tar.gz": "b1f9951daed81847c4732ad9d878e7b0f318a32d7da4bdc46815c2b1bc02f704",
+  "https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-amd64.tar.gz": "30eb0c9d265dadd6594d81ff442e7387909cacfdf86a75c051107fcdf0be3714",
+  "https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-arm64.tar.gz": "a25810ff8aed9039314da0dd87ca82c9a19761d2eed6b38ff6c3660afe85f282",
+  "https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-darwin-amd64.tar.gz": "3e4772c0171d836df20b8171171af50342bb5469b1e29b6bb30330764c6ea144",
+  "https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-darwin-arm64.tar.gz": "c9d41988bf7064aee153e5e17b11f1fd957be0af23c1af46e0d23bd0096a674e",
 }
