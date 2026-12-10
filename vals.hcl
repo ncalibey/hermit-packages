@@ -7,7 +7,7 @@ source = "https://github.com/helmfile/vals/releases/download/v${version}/vals_${
 version "0.39.0" "0.39.1" "0.39.2" "0.39.3" "0.39.4" "0.40.1" "0.41.0" "0.41.1"
         "0.41.2" "0.41.3" "0.42.0" "0.42.1" "0.42.2" "0.42.4" "0.42.6" "0.43.0" "0.43.1"
         "0.43.3" "0.43.6" "0.43.7" "0.43.9" "0.44.0" "0.44.1" "0.44.2" "0.44.4" "0.45.0"
-        "0.46.0" "0.46.1" "0.47.0" "0.50.0" "0.51.1" {
+        "0.46.0" "0.46.1" "0.47.0" "0.50.0" "0.51.1" "0.53.0" {
   auto-version {
     github-release = "helmfile/vals"
   }
@@ -138,4 +138,8 @@ sha256sums = {
   "https://github.com/helmfile/vals/releases/download/v0.51.1/vals_0.51.1_linux_arm64.tar.gz": "a61ca3407ec60dde9ea61442addb5c99a46f1925f0b35e295da05da94ce191b6",
   "https://github.com/helmfile/vals/releases/download/v0.51.1/vals_0.51.1_darwin_arm64.tar.gz": "38a4af1d38057cce8f98d137fed67bd17afc95461ed0f3dc18dc5f60bd50cea8",
   "https://github.com/helmfile/vals/releases/download/v0.51.1/vals_0.51.1_linux_amd64.tar.gz": "2f6ca3eb403ce35647c0ca9bca9b2b3535197b28f82d3a1919b2ccc4218a9c03",
+  "https://github.com/helmfile/vals/releases/download/v0.53.0/vals_0.53.0_darwin_amd64.tar.gz": "141ecfc11a75bb12ee174c1f61d2825f9a0783c2a0fd0b1d927e487cd44d38e5",
+  "https://github.com/helmfile/vals/releases/download/v0.53.0/vals_0.53.0_darwin_arm64.tar.gz": "a5e7ef77520d59fce0e2286e53602e899ffe1b3ce7c3a199c6ead72f5ba1c02e",
+  "https://github.com/helmfile/vals/releases/download/v0.53.0/vals_0.53.0_linux_arm64.tar.gz": "7bc05be99e028f86f5b323e4a9406fdd1762e2dd7791f5ec11b0e18443061f41",
+  "https://github.com/helmfile/vals/releases/download/v0.53.0/vals_0.53.0_linux_amd64.tar.gz": "933a2b14da018f8e3cc4752598371ffd9e6a39dfb026ad87d481fc0a2464c211",
 }
