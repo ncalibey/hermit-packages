@@ -30,7 +30,7 @@ version "1.6.3" "1.6.4" "1.7.0" "1.7.1" "1.7.2" "1.7.3" "1.7.4-nightly.125f34b"
 version "2.0.4" "2.0.5" "2.0.6" "2.1.0" "2.1.1" "2.1.2" "2.1.3" "2.1.4" "2.2.0" "2.2.2"
         "2.2.3" "2.2.4" "2.2.5" "2.2.6" "2.3.1" "2.3.3" "2.3.8" "2.3.11" "2.3.13" "2.3.15"
         "2.4.4" "2.4.7" "2.4.8" "2.4.10" "2.4.12" "2.4.15" "2.5.0" "2.5.1" "2.5.2" "2.5.3"
-        "2.5.6" "2.5.8" "2.5.10" "2.5.11" "2.5.12" "2.5.13" "2.5.15" "2.6.4" "2.6.6" {
+        "2.5.6" "2.5.8" "2.5.10" "2.5.11" "2.5.12" "2.5.13" "2.5.15" "2.6.4" "2.6.6" "2.6.11" {
   auto-version {
     github-release = "biomejs/biome"
     version-pattern = "^@biomejs/biome@(.*)"
@@ -297,4 +297,8 @@ sha256sums = {
   "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.6/biome-darwin-arm64": "dec6124a5e3ea475e8625a7a85b5a2ec939c1077624f95b78cfc1cb96199fab1",
   "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.6/biome-linux-arm64": "bd0c5860a6220b68ceb82d7a00b7a4ed97fbaf3904eb41bcb897f9ec74af4148",
   "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.6/biome-darwin-x64": "b92f74faad4521cff6bc45b54fc3806562d9aa136f8655222f1266e9819526e1",
+  "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-arm64": "d8242c51befc5685867cf6d103455e67a54a3de203f2287887806a95352f3f2b",
+  "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-x64": "5f0719892639cbc60736db80f904a17dfbe678ac8828400c2aa6f568cae2f8ed",
+  "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-x64": "c94c3ec02725db5bbeef2904990238f0321e8ba7c6a9f98b94f294719b0d3173",
+  "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-arm64": "d79702c12ec362865d8865a0ab4932797bb337bf3ab71377180bd7a174a0057e",
 }
