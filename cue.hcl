@@ -12,7 +12,7 @@ version "0.4.0" {
 version "0.4.1" "0.4.2" "0.4.3" "0.5.0" "0.6.0" "0.7.0" "0.7.1" "0.8.0" "0.8.1" "0.8.2"
         "0.9.0" "0.9.1" "0.9.2" "0.10.0" "0.10.1" "0.11.0" "0.11.1" "0.11.2" "0.12.0" "0.12.1"
         "0.13.0" "0.13.1" "0.13.2" "0.14.0" "0.14.1" "0.14.2" "0.15.0" "0.15.1" "0.15.3"
-        "0.15.4" "0.16.0" "0.16.1" "0.17.1" {
+        "0.15.4" "0.16.0" "0.16.1" "0.17.1" "0.18.1" {
   auto-version {
     github-release = "cue-lang/cue"
   }
@@ -154,4 +154,8 @@ sha256sums = {
   "https://github.com/cue-lang/cue/releases/download/v0.17.1/cue_v0.17.1_linux_amd64.tar.gz": "a39b0c97695069d95d276d99be0f5dbabb081d801bfdc9ba49b76efaf94e2369",
   "https://github.com/cue-lang/cue/releases/download/v0.17.1/cue_v0.17.1_linux_arm64.tar.gz": "0d729be30d52c952ca38fc9dcb692caa09d8463fa0b64df5781312779183fbcd",
   "https://github.com/cue-lang/cue/releases/download/v0.17.1/cue_v0.17.1_darwin_amd64.tar.gz": "80aa026c3f47400c7bfc228b3422fd56b7c6c5ea4d70686f8d8f01ced716d3de",
+  "https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_linux_amd64.tar.gz": "94ea726212617b7bcfaca76d93f4750828c5f4998e52f787d04f14ac159dde39",
+  "https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_linux_arm64.tar.gz": "a1bf67ed18efb1d8ba1d76c15246bd8e948765860add6067b0bab383b1380be1",
+  "https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_darwin_arm64.tar.gz": "c12ca54c1badddea1422e14c5a1276abc38b107e1cf32b4aeb2df57403f78347",
+  "https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_darwin_amd64.tar.gz": "157a2c72234f8442eed708dd78c4494c51cab497fcf9fc93413c3fde2e41e8ae",
 }

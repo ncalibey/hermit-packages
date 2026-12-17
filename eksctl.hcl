@@ -16,7 +16,7 @@ version "0.129.0" "0.130.0" "0.131.0" "0.132.0" "0.133.0" "0.134.0" "0.135.0"
         "0.201.0" "0.202.0" "0.203.0" "0.204.0" "0.205.0" "0.206.0" "0.207.0" "0.208.0"
         "0.209.0" "0.210.0" "0.211.0" "0.212.0" "0.213.0" "0.214.0" "0.215.0" "0.217.0"
         "0.218.0" "0.220.0" "0.221.0" "0.222.0" "0.223.0" "0.224.0" "0.225.0" "0.226.0"
-        "0.227.0" "0.228.0" "0.229.0" "0.230.0" "0.231.0" "0.232.0" {
+        "0.227.0" "0.228.0" "0.229.0" "0.230.0" "0.231.0" "0.232.0" "0.234.0" {
   auto-version {
     github-release = "weaveworks/eksctl"
   }
@@ -427,4 +427,8 @@ sha256sums = {
   "https://github.com/weaveworks/eksctl/releases/download/v0.232.0/eksctl_linux_arm64.tar.gz": "30172dea0a5d9575074b9e9582a087bc406bbeb53d68686829cdcecbb443d501",
   "https://github.com/weaveworks/eksctl/releases/download/v0.232.0/eksctl_darwin_amd64.tar.gz": "6440a4b4f4cd50e9467301bca48c384716cdc671956d1821b15547d20b6754db",
   "https://github.com/weaveworks/eksctl/releases/download/v0.232.0/eksctl_darwin_arm64.tar.gz": "40f8b447f8b2cc8484d46a43930296d64282008c98c14a023c37a1cc44d74ee5",
+  "https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_linux_arm64.tar.gz": "fbea99d793395e5931e9403974f375b66f8d67dba87cd5c89e94b46b3729da6e",
+  "https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_darwin_amd64.tar.gz": "825a37e2474c65289114f480ecdc936a54cb21585f960efbd0b15456b7fc907a",
+  "https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_linux_amd64.tar.gz": "d79a3fb8f60031685b685718d4fcf7ca11cc55f1eb35e441c95a8f4c57c8dae2",
+  "https://github.com/weaveworks/eksctl/releases/download/v0.234.0/eksctl_darwin_arm64.tar.gz": "1b12a15cf87cff962c8089beac18a4878d805656885dc77d4f0c554bae946ad8",
 }
