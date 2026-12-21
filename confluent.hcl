@@ -21,7 +21,7 @@ version "3.0.0" "3.0.1" "3.1.0" "3.1.1" "3.2.0" "3.2.1" "3.3.0" "3.4.0" "3.5.0" 
         "4.33.0" "4.34.0" "4.35.0" "4.36.0" "4.37.0" "4.38.0" "4.39.1" "4.41.0" "4.42.0"
         "4.43.0" "4.45.1" "4.47.0" "4.48.0" "4.50.0" "4.51.0" "4.52.0" "4.53.0" "4.54.0"
         "4.55.0" "4.58.0" "4.61.0" "4.62.0" "4.63.0" "4.64.0" "4.67.0" "4.70.0" "4.71.0"
-        "4.74.0" "4.75.0" "4.78.0" "4.81.0" "4.82.0" "4.82.1" "4.83.0" {
+        "4.74.0" "4.75.0" "4.78.0" "4.81.0" "4.82.0" "4.82.1" "4.83.0" "4.85.0" {
   auto-version {
     github-release = "confluentinc/cli"
     ignore-invalid-versions = true
@@ -650,4 +650,8 @@ sha256sums = {
   "https://github.com/confluentinc/cli/releases/download/v4.83.0/confluent_4.83.0_linux_amd64.tar.gz": "bbc31c70cb747e7f4d78bf3518548563c5357535f35a8d1d2e9b8c38eaee8c44",
   "https://github.com/confluentinc/cli/releases/download/v4.83.0/confluent_4.83.0_darwin_amd64.tar.gz": "6dbc6a1c9ef45783349036e5f49449153ae64ca9056ef92b6c6a853fa971cc71",
   "https://github.com/confluentinc/cli/releases/download/v4.83.0/confluent_4.83.0_linux_arm64.tar.gz": "e3ebcb93702d35ca71340413e3082464d94d78e77e4a6c6844e1b07d3f954607",
+  "https://github.com/confluentinc/cli/releases/download/v4.85.0/confluent_4.85.0_linux_amd64.tar.gz": "d91cd7120d0647c4dfe193711721b2cd747aa27d7e6c65d03972089b9198e7c1",
+  "https://github.com/confluentinc/cli/releases/download/v4.85.0/confluent_4.85.0_darwin_amd64.tar.gz": "700e86e9ba675faa8cacc08b9c64d0c36d62838cd0b1837b606d308ea2c3b77a",
+  "https://github.com/confluentinc/cli/releases/download/v4.85.0/confluent_4.85.0_darwin_arm64.tar.gz": "4cfe6b149964952d9fe01e9fbbdbe8ce939271b42b63b12331786432b23d83ed",
+  "https://github.com/confluentinc/cli/releases/download/v4.85.0/confluent_4.85.0_linux_arm64.tar.gz": "c34b50e1043476d821910f6c92f0057665b38abeeaceca512af111bc7ec33f3e",
 }
