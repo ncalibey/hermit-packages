@@ -17,7 +17,7 @@ version "0.16.4" "0.16.5" "0.16.6" "0.16.7" "0.16.8" "0.16.9" "0.16.10" "0.16.13
         "0.20.5" "0.23.0" "0.23.2" "0.23.4" "0.23.8" "0.24.0" "0.25.0" "0.25.2" "0.25.5"
         "0.25.8" "0.26.4" "0.26.6" "0.28.4" "0.29.2" "0.29.7" "0.29.9" "0.29.10" "0.30.0"
         "0.30.1" "0.30.3" "0.32.0" "0.33.0" "0.35.2" "0.35.4" "0.35.7" "0.40.0" "0.41.0"
-        "0.42.3" "0.43.0" {
+        "0.42.3" "0.43.0" "0.43.2" {
   auto-version {
     github-release = "daveshanley/vacuum"
   }
@@ -244,4 +244,8 @@ sha256sums = {
   "https://github.com/daveshanley/vacuum/releases/download/v0.43.0/vacuum_0.43.0_linux_x86_64.tar.gz": "dda7f381ad4429b0a788b888e646989554246c0116e93b7cf577b1ed1e8864c5",
   "https://github.com/daveshanley/vacuum/releases/download/v0.43.0/vacuum_0.43.0_linux_arm64.tar.gz": "28994fff7f72ddb9bc3db693ac02bd02bd10673d2d4bb5a1e11bf1a0a3c62feb",
   "https://github.com/daveshanley/vacuum/releases/download/v0.43.0/vacuum_0.43.0_darwin_x86_64.tar.gz": "0bba67c8d4a213dbfd57c0355c3fe79eb0bf5eee059b781e9e515adc0c375851",
+  "https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_linux_arm64.tar.gz": "d78293cd4cc4a0aa63d3cb17ecb43b7d1c51870f880588206ed3f1c3c1711150",
+  "https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_linux_x86_64.tar.gz": "254ddc2bdf7a410d5db4956dcbba5c916bf14d6897d9788938de6d7ea2f8e2e9",
+  "https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_darwin_x86_64.tar.gz": "0ff41193a3da000c8e4fa8d77b8e0e1546e768265529c6836e28603e0c6c8b5a",
+  "https://github.com/daveshanley/vacuum/releases/download/v0.43.2/vacuum_0.43.2_darwin_arm64.tar.gz": "6d72c950fc2e66002b8c8d2ecd99e4cb65caf4a0abcd8c01ecc30b0fc8dac279",
 }

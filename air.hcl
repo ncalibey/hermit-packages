@@ -7,7 +7,7 @@ version "1.27.3" "1.27.8" "1.27.9" "1.27.10" "1.29.0" "1.28.0" "1.30.0" "1.40.1"
         "1.47.0" "1.48.0" "1.49.0" "1.50.0" "1.51.0" "1.52.0" "1.52.1" "1.52.2" "1.52.3"
         "1.60.0" "1.61.0" "1.61.1" "1.61.4" "1.61.5" "1.61.7" "1.62.0" "1.63.0" "1.63.1"
         "1.63.4" "1.63.6" "1.64.0" "1.64.2" "1.64.4" "1.64.5" "1.65.1" "1.65.3" "1.67.4"
-        "1.67.5" {
+        "1.67.5" "1.68.0" {
   auto-version {
     github-release = "cosmtrek/air"
   }
@@ -194,4 +194,8 @@ sha256sums = {
   "https://github.com/cosmtrek/air/releases/download/v1.67.5/air_1.67.5_linux_arm64.tar.gz": "e1fb2e773bd6730e61b3d0c195d078ac85f9c5e48aebe05a2f4427e4c57846a2",
   "https://github.com/cosmtrek/air/releases/download/v1.67.5/air_1.67.5_linux_amd64.tar.gz": "dff4e9803574ac4c2244ff813278e38479235878fdbcd67affa902f71ca747f9",
   "https://github.com/cosmtrek/air/releases/download/v1.67.5/air_1.67.5_darwin_amd64.tar.gz": "41b70eb7eb8520f2bcbdb41637bb67dbfe2565156028752344a1d37ed48e7878",
+  "https://github.com/cosmtrek/air/releases/download/v1.68.0/air_1.68.0_linux_amd64.tar.gz": "48e08ed1e485a28d0769c4711e2d9db48c2bc64fea9fff4be8c2b6ef99112e31",
+  "https://github.com/cosmtrek/air/releases/download/v1.68.0/air_1.68.0_darwin_amd64.tar.gz": "b4f183db9db17038c4ac7b83c5205e283b4c8ee6048edbd3d07df7dbd12e3855",
+  "https://github.com/cosmtrek/air/releases/download/v1.68.0/air_1.68.0_darwin_arm64.tar.gz": "1570469e8b5ec9f9b5a3540f793bae2689f819d3f6c6780c3578fee34a688560",
+  "https://github.com/cosmtrek/air/releases/download/v1.68.0/air_1.68.0_linux_arm64.tar.gz": "e80e0b8ae990d9ecc99b257f5f1d114b69b7f0544e0e453ba077259f81a0aa70",
 }
