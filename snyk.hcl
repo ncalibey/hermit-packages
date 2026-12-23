@@ -46,7 +46,7 @@ version "1.1262.0" "1.1264.0" "1.1266.0" "1.1267.0" "1.1268.0" "1.1269.0" "1.127
         "1.1300.2" "1.1301.0" "1.1301.1" "1.1301.2" "1.1302.0" "1.1302.1" "1.1303.1" "1.1303.2"
         "1.1304.0" "1.1304.1" "1.1304.2" "1.1304.3" "1.1305.0" "1.1305.1" "1.1306.0" "1.1306.1"
         "1.1306.2" "1.1306.4" "1.1307.0" "1.1307.2" "1.1307.3" "1.1307.4" "1.1308.0" "1.1308.1"
-        "1.1308.2" "1.1308.3" "1.1308.4" "1.1309.0" {
+        "1.1308.2" "1.1308.3" "1.1308.4" "1.1309.0" "1.1310.0" {
   auto-version {
     github-release = "snyk/cli"
   }
@@ -417,4 +417,8 @@ sha256sums = {
   "https://github.com/snyk/cli/releases/download/v1.1309.0/snyk-linux": "4802579c2818938a2f4849d270df1139f310104286a8a5c6305328a3c2eb9e1c",
   "https://github.com/snyk/cli/releases/download/v1.1309.0/snyk-linux-arm64": "97d6c5d0aed21d0f8ae0b0b7764acab3c67f5ccd211b1069a6a74fd953e5c600",
   "https://github.com/snyk/cli/releases/download/v1.1309.0/snyk-macos": "886740e8b33e821f46e90ed6510ce09c1aa431f3ff2b16418eb42c4dcb6fe596",
+  "https://github.com/snyk/cli/releases/download/v1.1310.0/snyk-linux": "a7ce3733bf7f46264ba1981dc7985fb50d6cda5dfd37d35ed774f7924af4854d",
+  "https://github.com/snyk/cli/releases/download/v1.1310.0/snyk-linux-arm64": "fd7f15ac4bd466e76378d0fdea4e10f05e70446c7f7781cec4abd2602108b09f",
+  "https://github.com/snyk/cli/releases/download/v1.1310.0/snyk-macos-arm64": "5dc52d8ed7eba842f63f880e1942c857e0b7aa55ca0a4816c0b8fe84b7804920",
+  "https://github.com/snyk/cli/releases/download/v1.1310.0/snyk-macos": "f27ec0bd030bcf591989d3d1059a11917d5df819c6c933f28893b8b336bd51aa",
 }
