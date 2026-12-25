@@ -23,7 +23,7 @@ version "0.15.22" "0.15.23" "0.15.24" "0.15.25" "0.15.26" "0.15.27" "0.16.0" "0.
         "3.8.12" "3.8.13" "3.8.14" "3.9.0" "3.9.3" "3.9.4" "3.9.5" "3.9.6" "3.9.7" "3.9.8"
         "3.10.0" "3.10.1" "3.11.0" "3.11.1" "3.11.2" "3.11.3" "3.11.4" "3.11.11" "3.11.12"
         "3.11.13" "3.11.15" "3.11.16" "3.11.18" "3.11.19" "3.11.20" "3.11.21" "3.11.24"
-        "3.11.26" "3.11.28" "3.11.29" "3.11.30" "3.11.31" "3.11.32" {
+        "3.11.26" "3.11.28" "3.11.29" "3.11.30" "3.11.31" "3.11.32" "3.12.0" {
   auto-version {
     github-release = "sqldef/sqldef"
   }
@@ -534,4 +534,8 @@ sha256sums = {
   "https://github.com/sqldef/sqldef/releases/download/v3.11.32/mysqldef_linux_arm64.tar.gz": "0f24c2ce1d9aaf59e4337fcfad8fdfd652b02d6cd89664f76eb437dbe5fd7de1",
   "https://github.com/sqldef/sqldef/releases/download/v3.11.32/mysqldef_darwin_arm64.zip": "d6a53583740a0d5c4f0dfcbbb9f3306e954ad8108e95d2c25340baa70813f1f7",
   "https://github.com/sqldef/sqldef/releases/download/v3.11.32/mysqldef_darwin_amd64.zip": "695ffd1ef905efe5348c01a8815187f6f450c040fe32bc72ec85ee9300f169fb",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/mysqldef_darwin_arm64.zip": "298d755de901a0e656a2ccff5e38cdb98136af11a0d528eb8243b2d996de7913",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/mysqldef_linux_amd64.tar.gz": "4a1a5e5396d4cc3fa9eea9283116c73931953789497447a9a993f28fb5d19072",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/mysqldef_linux_arm64.tar.gz": "bfaa4c4e4c81535efeec640895a3006124431d20478d2de2700d05a6adbbeaa6",
+  "https://github.com/sqldef/sqldef/releases/download/v3.12.0/mysqldef_darwin_amd64.zip": "1402e5f35855cbd490336fef50772078809c9c899d6337488940396c511160f0",
 }
