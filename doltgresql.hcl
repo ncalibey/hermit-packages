@@ -9,7 +9,7 @@ env = {
 version "0.50.0" "0.50.1" "0.51.0" "0.51.1" "0.51.2" "0.52.1" "0.52.2" "0.52.3"
         "0.53.0" "0.53.4" "0.54.7" "0.54.10" "0.55.1" "0.55.2" "0.55.5" "0.55.6" "0.56.2"
         "0.56.3" "0.56.4" "0.56.7" "0.56.8" "0.57.3" "1.0.0" "1.1.0" "1.2.0" "1.3.0" "1.3.3"
-        "1.4.0" "1.5.0" "1.5.3" "1.5.4" "1.6.0" {
+        "1.4.0" "1.5.0" "1.5.3" "1.5.4" "1.6.0" "1.6.1" {
   auto-version {
     github-release = "dolthub/doltgresql"
   }
@@ -144,4 +144,8 @@ sha256sums = {
   "https://github.com/dolthub/doltgresql/releases/download/v1.6.0/doltgresql-linux-arm64.tar.gz": "ea563cab379e7237d584d01619ebbdb5d9b3115a52373004a1ac4661cfc11b5a",
   "https://github.com/dolthub/doltgresql/releases/download/v1.6.0/doltgresql-linux-amd64.tar.gz": "86f6ca0a45edb6c2234c4e26e5da53d5e7db795a4906a0e53fc65faf30a759bf",
   "https://github.com/dolthub/doltgresql/releases/download/v1.6.0/doltgresql-darwin-amd64.tar.gz": "0a7624c3ce54f236339c09704a682baac1cb86b5c12f5f43f365c675087259ea",
+  "https://github.com/dolthub/doltgresql/releases/download/v1.6.1/doltgresql-linux-amd64.tar.gz": "ce983b086b181d71c3a57e55500ac25fa3ed50cd492c83416167e1a8f82b244a",
+  "https://github.com/dolthub/doltgresql/releases/download/v1.6.1/doltgresql-darwin-amd64.tar.gz": "8709e77b0865741f3f92be8e425cebb01d93ff565090dc96c0845fda80ff1a7e",
+  "https://github.com/dolthub/doltgresql/releases/download/v1.6.1/doltgresql-darwin-arm64.tar.gz": "e03f2c60c0b2ac9eaa0bbe0e158a47703b142685f12f34a38fd02f5d7665914d",
+  "https://github.com/dolthub/doltgresql/releases/download/v1.6.1/doltgresql-linux-arm64.tar.gz": "e61405fa98c34b3767ee78a1df660b65a0d87ebbaebf5c735e747a9275c69a6a",
 }
