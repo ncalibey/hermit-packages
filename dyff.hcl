@@ -4,7 +4,7 @@ binaries = ["dyff"]
 
 version "1.4.6" "1.4.7" "1.5.0" "1.5.1" "1.5.2" "1.5.3" "1.5.4" "1.5.5" "1.5.6" "1.5.7"
         "1.5.8" "1.6.0" "1.7.0" "1.7.1" "1.8.0" "1.8.1" "1.9.0" "1.9.1" "1.9.2" "1.9.3" "1.9.4"
-        "1.10.1" "1.10.2" "1.10.3" "1.10.4" "1.10.5" "1.11.2" "1.11.3" "1.12.0" {
+        "1.10.1" "1.10.2" "1.10.3" "1.10.4" "1.10.5" "1.11.2" "1.11.3" "1.12.0" "1.13.1" {
   source = "https://github.com/homeport/dyff/releases/download/v${version}/dyff_${version}_${os}_${arch}.tar.gz"
 
   auto-version {
@@ -129,4 +129,8 @@ sha256sums = {
   "https://github.com/homeport/dyff/releases/download/v1.12.0/dyff_1.12.0_darwin_arm64.tar.gz": "3c1bbefb44ec92675c9fc1349a102a41d2568f294fd1fd4e468dc0804944040f",
   "https://github.com/homeport/dyff/releases/download/v1.12.0/dyff_1.12.0_linux_arm64.tar.gz": "c9710f57940306abc1e34e2bf1a1ba94e6a92c543cde4e5dfaea169ded06e832",
   "https://github.com/homeport/dyff/releases/download/v1.12.0/dyff_1.12.0_linux_amd64.tar.gz": "50b43017a7474c2216694d0b5387439488a1d3c2b5eefe1674cd0e5c18bc0316",
+  "https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_darwin_amd64.tar.gz": "c99b46c2c9a56a1cf2a3e1c91f1f25444a8f908461303e85f86d711e6411eb43",
+  "https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_darwin_arm64.tar.gz": "54c602cc435c374e76e6e2c5640668a1c95e5cac84c90c3117252ce3b47a4b88",
+  "https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_linux_amd64.tar.gz": "d88b063753088d5761eed6f27fc83db030eaa6b5b3655d86c51e5cf39a881c88",
+  "https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_linux_arm64.tar.gz": "f420724e75023fb1d16e0855a8b64d6f29bc74d94ef51acdc63d5c20626a929f",
 }
